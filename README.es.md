@@ -30,7 +30,7 @@ Este kit sirve para que sepas, antes de publicar, si una publicación hecha con 
 - **[Lista de verificación](kit/CHECKLIST.es.md)**: siete puntos para mirar antes de publicar, sin instalar nada.
 - **[Tabla de publicaciones](kit/posts.csv)**: guarda qué hizo la IA, si parece real y si tiene etiqueta.
 - **[Verificador](kit/confere.py)**: lee la tabla y señala las publicaciones que hay que resolver.
-- **[Ejemplos](exemplos/)**: seis publicaciones inventadas, dos por resolver, y la versión corregida.
+- **[Ejemplos](exemplos/posts-antes.es.csv)**: seis publicaciones inventadas, dos por resolver, y la [versión corregida](exemplos/posts-depois.es.csv).
 - **[Playbook](PLAYBOOK.es.md)**: desde la carpeta vacía hasta la rutina de la semana.
 - **[Pruebas](testes/test_confere.py)**: 14 pruebas del verificador.
 

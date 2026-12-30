@@ -30,7 +30,7 @@ This kit helps you find out, before publishing, whether a post made with AI need
 - **[Checklist](kit/CHECKLIST.en.md)**: seven items to look at before publishing, with nothing to install.
 - **[Post table](kit/posts.csv)**: records what the AI did, whether it looks real, and whether there's a label.
 - **[Checker](kit/confere.py)**: reads the table and points out the posts you need to fix.
-- **[Examples](exemplos/)**: six made-up posts, two that need fixing, and the fixed version.
+- **[Examples](exemplos/posts-antes.en.csv)**: six made-up posts, two that need fixing, and the [fixed version](exemplos/posts-depois.en.csv).
 - **[Playbook](PLAYBOOK.en.md)**: from an empty folder to a weekly routine.
 - **[Tests](testes/test_confere.py)**: 14 tests for the checker.
 
