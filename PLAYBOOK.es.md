@@ -18,9 +18,9 @@ python3 -m unittest discover -s testes      # termina en OK
 cp kit/posts.csv meus-posts.csv
 ```
 
-## 2. Haz la lista de los posts de la semana
+## 2. Haz la lista de las publicaciones de la semana
 
-Pega el texto de [kit/PEDIDO.es.md](kit/PEDIDO.es.md) en tu IA y responde las preguntas. O abre `meus-posts.csv` en una hoja de cálculo y escribe una línea por post:
+Pega el texto de [kit/PEDIDO.es.md](kit/PEDIDO.es.md) en tu IA y responde las preguntas. O abre `meus-posts.csv` en una hoja de cálculo y escribe una línea por publicación:
 
 ```
 post;formato;ia_fez;parece_real;rotulo
@@ -45,11 +45,11 @@ python3 kit/confere.py meus-posts.csv
 
 ## 4. Publica y revisa
 
-En Instagram desde el celular, la opción “Añadir etiqueta de IA” está en la última pantalla, donde escribes el texto de la publicación, antes de Compartir. En las historias, abre las opciones y busca “Etiqueta de IA”. El nombre y el lugar pueden cambiar. ¿No la encontraste? Busca “etiqueta de IA” en la ayuda de la aplicación. Después, abre el post y fíjate si aparece el aviso.
+En Instagram desde el celular, la opción “Añadir etiqueta de IA” está en la última pantalla, donde escribes el texto de la publicación, antes de Compartir. En las historias, abre las opciones y busca “Etiqueta de IA”. El nombre y el lugar pueden cambiar. ¿No la encontraste? Busca “etiqueta de IA” en la ayuda de la aplicación. Después, abre la publicación y fíjate si aparece el aviso.
 
 ## 5. Lo que ya está publicado
 
-Haz la misma lista con los posts antiguos. Si es de IA y parece real, decláralo. Si la foto es tuya y la marcaron por error, pide una revisión.
+Haz la misma lista con las publicaciones antiguas. Si es de IA y parece real, decláralo. Si la foto es tuya y la marcaron por error, pide una revisión.
 
 ## 6. Repite cada semana
 

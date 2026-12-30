@@ -16,7 +16,7 @@ Guía completa, con las 3 dudas y ejemplos: **https://inematds.github.io/rotulo-
 
 ## Pídeselo a tu IA
 
-Copia el texto de [kit/PEDIDO.md](kit/PEDIDO.es.md) y pégalo en la IA que ya usas. Te pregunta por una publicación a la vez.
+Copia el texto de [kit/PEDIDO.es.md](kit/PEDIDO.es.md) y pégalo en la IA que ya usas. Te pregunta por una publicación a la vez.
 
 ## Cuánto cuesta
 
@@ -26,8 +26,8 @@ La guía y el kit son gratis, y el kit no cobra por usarlo. La conversación con
 
 Este kit sirve para que sepas, antes de publicar, si una publicación hecha con IA necesita etiqueta. Para eso, recibes:
 
-- **[Pedido listo](kit/PEDIDO.es.md)**: hace que la IA pregunte sobre cada publicación y arme la tabla.
-- **[Lista de revisión](kit/CHECKLIST.es.md)**: siete puntos para mirar antes de publicar, sin instalar nada.
+- **[Instrucción lista](kit/PEDIDO.es.md)**: hace que la IA pregunte sobre cada publicación y arme la tabla.
+- **[Lista de verificación](kit/CHECKLIST.es.md)**: siete puntos para mirar antes de publicar, sin instalar nada.
 - **[Tabla de publicaciones](kit/posts.csv)**: guarda qué hizo la IA, si parece real y si tiene etiqueta.
 - **[Verificador](kit/confere.py)**: lee la tabla y señala las publicaciones que hay que resolver.
 - **[Ejemplos](exemplos/)**: seis publicaciones inventadas, dos por resolver, y la versión corregida.
@@ -39,7 +39,7 @@ Este kit sirve para que sepas, antes de publicar, si una publicación hecha con 
 ## El proceso, de principio a fin
 
 1. 🧠 **Empezar por lo que es tuyo.** La historia y la opinión vienen de la persona; la IA se queda en los acabados.
-2. 🤖 **Hacer la lista de publicaciones.** La IA sigue el [pedido](kit/PEDIDO.es.md), pregunta y arma `meus-posts.csv`.
+2. 🤖 **Hacer la lista de publicaciones.** La IA sigue la [instrucción](kit/PEDIDO.es.md), pregunta y arma `meus-posts.csv`.
 3. 🧠 **Decir si parece real.** Responde una persona; si tiene dudas, se lo muestra a otra.
 4. ⚙️ **Verificar.** `python3 kit/confere.py meus-posts.csv`
 5. 🧠 **Poner la etiqueta en la aplicación** y solo entonces publicar.
