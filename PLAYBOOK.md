@@ -45,7 +45,7 @@ python3 kit/confere.py meus-posts.csv
 
 ## 4. Publique e olhe
 
-Ponha o rótulo antes de compartilhar. O nome e o lugar da opção mudam; procure “rótulo de IA” na ajuda do aplicativo. Depois, abra o post e veja se o aviso aparece.
+No Instagram do celular, a opção “Adicionar rótulo de IA” fica na última tela, onde você escreve a legenda, antes de Compartilhar. No Story, abra as opções e procure “Rótulo de IA”. O nome e o lugar podem mudar. Não achou? Procure “rótulo de IA” na ajuda do aplicativo. Depois, abra o post e veja se o aviso aparece.
 
 ## 5. O que já está no ar
 

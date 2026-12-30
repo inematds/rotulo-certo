@@ -580,7 +580,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <a class="ir" href="#parte-1">Fazer agora: conferir o post</a></article>
 <article class="passo">
 <header><span class="n">4</span><h3>Ponha o rótulo e publique</h3></header>
-<div class="quem"><span class="tag">Você</span><p>Liga a opção de rótulo de IA no aplicativo antes de compartilhar.</p></div>
+<div class="quem"><span class="tag">Você</span><p>Na tela da legenda, antes de Compartilhar, liga “Adicionar rótulo de IA”.</p></div>
 <p class="porque"><span>Por quê</span> Depois que o sistema detecta a falta, o alcance já foi limitado.</p>
 <a class="ir" href="#parte-3">Já publicou? Veja o que fazer</a></article>
 </div>
@@ -598,11 +598,13 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </div><figure><img alt="Uma balança com uma foto de um lado e um desenho do outro" height="505" loading="lazy" src="assets/parte-1.jpg" width="900"></figure></div>
 <div class="lab">
 <h4>Responda às duas perguntas e veja se precisa</h4>
-<div class="dois" style="margin:0 0 18px"><div><p class="op-t">O que a IA fez?</p><div class="ops" data-grupo role="group" aria-label="O que a IA fez?"><button type="button" data-ver="t">criou a imagem</button><button type="button" data-ver="p">um ajuste pequeno</button></div></div>
+<div class="dois" style="margin:0 0 18px"><div><p class="op-t">O que a IA fez?</p><div class="ops" data-grupo role="group" aria-label="O que a IA fez?"><button type="button" data-ver="t">criou a imagem</button><button type="button" data-ver="m">trocou uma parte importante</button><button type="button" data-ver="p">um ajuste pequeno</button></div></div>
 <div><p class="op-t">Parece real?</p><div class="ops" data-grupo role="group" aria-label="Parece real?"><button type="button" data-ver="s">sim</button><button type="button" data-ver="n">não</button></div></div></div>
 <div aria-live="polite">
 <div class="cx" data-caso="t+s"><h5>🏷️ Ponha o rótulo</h5><p>É a paciente da clínica: parece foto, mas a pessoa não existe.</p></div>
 <div class="cx" data-caso="t+n"><h5>✅ Não precisa</h5><p>É o desenho do consultório: ninguém confunde com uma foto.</p></div>
+<div class="cx" data-caso="m+s"><h5>🏷️ Ponha o rótulo</h5><p>É a foto de verdade em que a IA trocou o rosto, o produto ou o lugar.</p></div>
+<div class="cx" data-caso="m+n"><h5>✅ Não precisa</h5><p>É a ilustração em que a IA refez o cenário. Continua parecendo desenho.</p></div>
 <div class="cx" data-caso="p+s"><h5>✅ Não precisa</h5><p>É a foto da sua equipe com a luz corrigida: a cena aconteceu.</p></div>
 <div class="cx" data-caso="p+n"><h5>✅ Não precisa</h5><p>É um desenho seu com a cor acertada. Não parece real e a IA mudou pouco.</p></div>
 </div>
@@ -667,7 +669,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <h4>Escolha a sua situação e veja o próximo passo</h4>
 <div class="ops" data-grupo role="group" aria-label="A sua situação"><button type="button" data-ver="a">ninguém me avisou</button><button type="button" data-ver="b">fui avisado, e é IA</button><button type="button" data-ver="c">fui avisado, e a foto é real</button></div>
 <div aria-live="polite" style="margin-top:18px">
-<div class="cx" data-caso="a"><h5>Declare antes que o sistema ache</h5><p>Faça a lista dos posts de IA que parecem reais e ponha o rótulo. Comece pelos que ainda trazem gente nova.</p></div>
+<div class="cx" data-caso="a"><h5>Declare antes que o sistema ache</h5><p>A Meta diz que avisa quando limita um post. Se não chegou aviso, faça a lista dos posts de IA que parecem reais e ponha o rótulo. Comece pelos que ainda trazem gente nova.</p></div>
 <div class="cx" data-caso="b"><h5>Declare o uso de IA</h5><p>É o que o aviso pede. Depois, o post pode voltar a ser recomendado. Poder voltar não garante o alcance de antes.</p></div>
 <div class="cx" data-caso="c"><h5>Peça a revisão</h5><p>O sistema pode errar. Guarde a foto original do celular e não ponha um rótulo que não é verdade.</p></div>
 </div>
@@ -809,7 +811,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <ol class="tres">
 <li><p>Separe os posts da semana que têm imagem, vídeo ou voz feitos com IA.</p></li>
 <li><p>Cole o pedido e responda às perguntas dela, um post por vez.</p></li>
-<li><p>Ponha o rótulo, no aplicativo, nos posts que ela apontar.</p></li>
+<li><p>Nos posts que ela apontar, ponha o rótulo: no Instagram do celular, avance até a última tela, onde você escreve a legenda, e ligue <b>“Adicionar rótulo de IA”</b> antes de tocar em Compartilhar. No Story, abra as opções e procure “Rótulo de IA”. O nome e o lugar podem mudar um pouco.</p></li>
 </ol>
 <div class="pedido">
 <div class="pedido-barra">
@@ -819,11 +821,11 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 </div>
 <pre id="pedidoTxt">Quero usar o método Rótulo Certo nos meus posts. O kit está em https://github.com/inematds/rotulo-certo (se não conseguir abrir, siga as regras abaixo).
 
-1. Pergunte, um post por vez: é imagem, vídeo, voz ou só texto? O que a IA fez: tudo, uma parte importante, um ajuste pequeno ou nada? Alguém pode confundir com algo real?
+1. Pergunte, um post por vez: é imagem, vídeo, voz ou só texto? O que a IA fez: tudo, uma parte importante, um ajuste pequeno ou nada? Alguém pode confundir com algo real? O rótulo de IA já está no post? Se for vídeo com fala, pergunte da cena e da voz separadas e faça uma linha para cada: a filmagem pode ser real e a voz, de IA.
 2. Aplique a regra que o Instagram e o Facebook anunciaram em 2 de dezembro de 2026: imagem, vídeo ou voz que parece real e que a IA criou, ou em que mudou uma parte importante, precisa de rótulo. Desenho que ninguém confunde com foto e ajuste pequeno não precisam. Texto fica de fora.
 3. Se eu ficar em dúvida se parece real, não decida por mim: peça que eu mostre a outra pessoa. Continuou a dúvida, recomende o rótulo.
 4. Para cada post, pergunte qual parte é minha: a história, a opinião, a foto. Se não houver nada meu, me avise e sugira o que eu posso acrescentar de verdade. Não invente cliente, depoimento nem resultado.
-5. No fim, mostre uma tabela: post, formato, o que a IA fez, parece real, precisa de rótulo e o que falta fazer.
+5. No fim, mostre uma tabela: post, formato, o que a IA fez, parece real, precisa de rótulo, já tem rótulo e o que falta fazer.
 6. Se você consegue rodar programas, peça o meu sim, baixe o kit, preencha meus-posts.csv e rode kit/confere.py. Mostre a resposta inteira.
 
 Não prometa alcance. Não me ajude a esconder que a imagem é de IA. Comece pela primeira pergunta.</pre>
