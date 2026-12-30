@@ -1,6 +1,6 @@
 # Rótulo Certo
 
-[![Rótulo Certo](guia/en/assets/banner-en.jpg)](https://inematds.github.io/rotulo-certo/guia/en/)
+[![Rótulo Certo](guia/assets/banner-en.jpg)](https://inematds.github.io/rotulo-certo/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ Full guide, with the 3 common questions and examples: **https://inematds.github.
 
 ## Ask your AI
 
-Copy the text from [kit/PEDIDO.md](kit/PEDIDO.en.md) and paste it into the AI you already use. It asks about one post at a time.
+Copy the text from [kit/PEDIDO.en.md](kit/PEDIDO.en.md) and paste it into the AI you already use. It asks about one post at a time.
 
 ## How much it costs
 
@@ -26,7 +26,7 @@ The guide and the kit are free, and the kit doesn't charge per use. Your chat wi
 
 This kit helps you find out, before publishing, whether a post made with AI needs a label. For that, you get:
 
-- **[Ready-made request](kit/PEDIDO.en.md)**: has the AI ask about each post and build the table.
+- **[Ready-made prompt](kit/PEDIDO.en.md)**: has the AI ask about each post and build the table.
 - **[Checklist](kit/CHECKLIST.en.md)**: seven items to look at before publishing, with nothing to install.
 - **[Post table](kit/posts.csv)**: records what the AI did, whether it looks real, and whether there's a label.
 - **[Checker](kit/confere.py)**: reads the table and points out the posts you need to fix.
@@ -39,7 +39,7 @@ This kit helps you find out, before publishing, whether a post made with AI need
 ## The process, from start to finish
 
 1. 🧠 **Start with what's yours.** The story and the opinion come from the person; the AI only does the finishing touches.
-2. 🤖 **List the posts.** The AI follows the [request](kit/PEDIDO.en.md), asks questions, and builds `meus-posts.csv`.
+2. 🤖 **List the posts.** The AI follows the [prompt](kit/PEDIDO.en.md), asks questions, and builds `meus-posts.csv`.
 3. 🧠 **Say whether it looks real.** A person answers; if in doubt, they show it to someone else.
 4. ⚙️ **Check.** `python3 kit/confere.py meus-posts.csv`
 5. 🧠 **Add the label in the app** and only then publish.
@@ -53,13 +53,13 @@ git clone https://github.com/inematds/rotulo-certo.git
 cd rotulo-certo
 python3 -m unittest discover -s testes
 
-# exemplo com dois posts a resolver (sai com código 1)
-python3 kit/confere.py exemplos/posts-antes.csv
+# example with two posts to fix (exits with code 1)
+python3 kit/confere.py exemplos/posts-antes.en.csv
 
-# os mesmos posts, arrumados (sai com código 0)
-python3 kit/confere.py exemplos/posts-depois.csv
+# the same posts, fixed (exits with code 0)
+python3 kit/confere.py exemplos/posts-depois.en.csv
 
-# os seus
+# your own
 cp kit/posts.csv meus-posts.csv
 ```
 

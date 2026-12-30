@@ -24,7 +24,7 @@ Pega el texto de [kit/PEDIDO.es.md](kit/PEDIDO.es.md) en tu IA y responde las pr
 
 ```
 post;formato;ia_fez;parece_real;rotulo
-Paciente sorrindo que não existe;imagem;tudo;sim;não
+Paciente sonriendo que no existe;imagem;tudo;sim;não
 ```
 
 Un video con una escena real y voz de IA necesita dos líneas: una de `video` y otra de `voz`.

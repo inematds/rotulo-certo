@@ -63,7 +63,7 @@ class Regra(unittest.TestCase):
 
 class Arquivo(unittest.TestCase):
     def test_exemplos(self):
-        for nome, codigo, frase in (("antes", 1, "6 post(s), 2 a resolver"), ("depois", 0, "6 post(s), 0 a resolver")):
+        for nome, codigo, frase in [(n + l, c, f"6 post(s), {k} a resolver") for l in ("", ".en", ".es") for n, c, k in (("antes", 1, 2), ("depois", 0, 0))]:
             p = subprocess.run([sys.executable, RAIZ / "kit/confere.py", RAIZ / f"exemplos/posts-{nome}.csv"], capture_output=True, text=True)
             self.assertEqual(p.returncode, codigo)
             self.assertIn(frase, p.stdout)

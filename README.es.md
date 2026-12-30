@@ -54,10 +54,10 @@ cd rotulo-certo
 python3 -m unittest discover -s testes
 
 # ejemplo con dos publicaciones por resolver (termina con código 1)
-python3 kit/confere.py exemplos/posts-antes.csv
+python3 kit/confere.py exemplos/posts-antes.es.csv
 
 # las mismas publicaciones, corregidas (termina con código 0)
-python3 kit/confere.py exemplos/posts-depois.csv
+python3 kit/confere.py exemplos/posts-depois.es.csv
 
 # las tuyas
 cp kit/posts.csv meus-posts.csv

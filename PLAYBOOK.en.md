@@ -24,7 +24,7 @@ Paste the text from [kit/PEDIDO.md](kit/PEDIDO.en.md) into your AI and answer th
 
 ```
 post;formato;ia_fez;parece_real;rotulo
-Paciente sorrindo que não existe;imagem;tudo;sim;não
+Smiling patient who does not exist;imagem;tudo;sim;não
 ```
 
 The values stay in Portuguese. This example describes a smiling patient who doesn't exist: `imagem` (image), `tudo` (all of it was made by AI), `sim` (yes, it looks real), and `não` (no, it has no label). The other accepted values are `muito` (a lot), `pouco` (a little), `nada` (nothing), and `não sei` (I don't know).
